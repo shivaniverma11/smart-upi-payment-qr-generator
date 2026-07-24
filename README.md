@@ -1,2 +1,25 @@
-# TakePaymentOnlineQRcode
- The Online Payment QR Code System is a modern digital solution designed to simplify transactions. It uses QR (Quick Response) codes to enable fast and secure payments. The project is developed using the Python programming language. It is useful for small businesses, दुकानदार, and individual users. 
+# Smart UPI Payment QR Generator
+
+A Python-based application that generates a UPI payment QR code using user-provided payment details.
+
+## Features
+
+- Accepts UPI ID as input
+- Accepts recipient name
+- Accepts payment amount
+- Accepts payment message
+- Generates a UPI payment QR code
+- Saves the QR code as a PNG image
+- Automatically adds a timestamp to the generated QR code filename
+
+## Technologies Used
+
+- Python
+- QRCode Library
+
+## Installation
+
+Install the required library:
+
+```bash
+pip install qrcode[pil]
